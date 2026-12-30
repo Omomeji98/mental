@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mental Maths Challenge</title>
+  <link rel="stylesheet" href="mental.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🧠 Mental Maths Challenge</h1>
+      <p class="subtitle">Train your brain. Improve your speed. Beat your best score.</p>
+    </header>
+
+    <!-- Settings -->
+    <section class="card settings-card">
+      <div class="section-title">CHALLENGE SETTINGS</div>
+      <div class="settings-row">
+        <div class="setting-group">
+          <label>Time limit</label>
+          <div class="input-wrap">
+            <select id="minutes"></select>
+            <span>min</span>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <label>1st number digits</label>
+          <div class="input-wrap">
+            <select id="digits1"></select>
+            <span>digit(s)</span>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <label>2nd number digits</label>
+          <div class="input-wrap">
+            <select id="digits2"></select>
+            <span>digit(s)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="card stat-card">
+        <div class="stat-label">TIME LEFT</div>
+        <div id="timer" class="stat-value timer">02:00</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">YOUR SCORE</div>
+        <div id="score" class="stat-value score">Score: 0</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">QUESTIONS</div>
+        <div id="progress" class="stat-value progress">Answered: 0</div>
+      </div>
+    </section>
+
+    <!-- Question -->
+    <section class="card question-card">
+      <div class="section-title">SOLVE THIS MULTIPLICATION</div>
+
+      <div class="equation">
+        <span id="num1" class="number">11</span>
+        <span class="times">×</span>
+        <span id="num2" class="number">24</span>
+      </div>
+
+      <label class="answer-label" for="answer">Your answer</label>
+      <input
+        type="text"
+        id="answer"
+        inputmode="numeric"
+        autocomplete="off"
+        placeholder="Type your answer"
+      />
+
+      <button id="submitBtn" class="btn btn-primary" disabled>
+        SUBMIT ANSWER
+      </button>
+    </section>
+
+    <!-- Status -->
+    <p id="status" class="status">Ready? Choose your challenge and press Start.</p>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="startBtn" class="btn btn-green">▶  START CHALLENGE</button>
+      <button id="resetBtn" class="btn btn-reset">↻  RESET</button>
+    </div>
+
+    <p class="tip">
+      Tip: Set different digit lengths for each number (1–10) and a 1–60 minute time limit.
+    </p>
+
+    <footer>
+      © Copyright @aceworld 2027
+    </footer>
+  </div>
+
+  <script src="mental.js"></script>
+</body>
+</html>
